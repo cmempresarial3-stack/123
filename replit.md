@@ -334,6 +334,14 @@ ls -lh assets/*.png
 - Builds subsequentes são mais rápidos (~3-5 min)
 - Use `--legacy-peer-deps` sempre!
 
+### 🪟 Rodando no Windows Local
+Para rodar o projeto no seu computador Windows, consulte o arquivo **WINDOWS_SETUP_COMPLETO.md** que contém:
+- Passo a passo completo em PowerShell (copiar/colar)
+- Limpeza de cache e reinstalação de dependências
+- Como testar no Expo Go
+- Como gerar APK (EAS Build ou Gradle local)
+- Troubleshooting completo de erros comuns
+
 ## 🎯 Próximos Passos (Opcional)
 
 1. **Expandir Bíblia**: Adicionar todos os capítulos da ACF completa
